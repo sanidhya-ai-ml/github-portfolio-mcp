@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "github-portfolio": {
+      "command": "python",
+      "args": ["/path/to/github-portfolio-mcp/server/stdio_main.py"],
+      "env": {
+        "GEMINI_API_KEY": "your-gemini-api-key",
+        "GITHUB_TOKEN": "your-github-token-optional",
+        "GITHUB_USERNAME": "sanidhya-ai-ml"
+      }
+    }
+  }
+}
