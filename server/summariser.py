@@ -38,7 +38,7 @@ async def summarise_readme(readme_text: str, repo_name: str = "") -> str:
 
     try:
         response = await _get_client().chat.completions.create(
-            model="gemini-2.0-flash",
+            model="gemini-2.5-flash",
             messages=[
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": user_message},
